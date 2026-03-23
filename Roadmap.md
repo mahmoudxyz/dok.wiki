@@ -26,3 +26,4 @@ These are things to be implemented one by one (I will always reorder them):
 - [ ] Conventions over configurations is not yet highly implemented
 - [ ] internal anchors, which could enable toc and ref manager 
 - [ ] typographically perfect, yet very fast
+- [ ] Grid System
