@@ -3,7 +3,7 @@ These are things to be implemented one by one:
 [DONE] add functions
 [DONE] code pretty indentation 
 - [ ] Smart calculations for the remaining spaces and gaps and give each element fair space. Messy Boxes 
-- [ ] (Kerning, Hyphenation, Widow/orphan, Justification, Page balance) (smart way that not slow the render)
+- [ ] (Kerning, Hyphenation, Widow/orphan, Justification, Page balance) (smart way that not slow the render) (You cannot delegate layout to the reader's software)
 - [ ] HTML interactivity 
 - [ ] LOOPS
 - [ ] Exact margins and paper sizes that override defaults
