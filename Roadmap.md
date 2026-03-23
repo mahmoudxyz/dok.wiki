@@ -22,3 +22,4 @@ These are things to be implemented one by one (I will always reorder them):
 - [ ] Math
 - [ ] Escape Characters(or semantic newline) (\n is important)
 - [ ] Conventions over configurations is not yet highly implemented
+- [ ] internal anchors, which could enable toc and ref manager 
