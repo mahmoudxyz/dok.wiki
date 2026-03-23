@@ -20,3 +20,4 @@ These are things to be implemented one by one (I will always reorder them):
 - [ ] Conditional rendering and slots
 - [ ] loops AND variables
 - [ ] Math
+- [ ] Escape Characters(or semantic newline) (\n is important)
