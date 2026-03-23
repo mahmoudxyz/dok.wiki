@@ -19,4 +19,4 @@ These are things to be implemented one by one:
 - [ ] VS Code extension
 - [ ] Conditional rendering and slots
 - [ ] loops AND variables
-- [ ] 
+- [ ] Math
