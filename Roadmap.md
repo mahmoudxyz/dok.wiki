@@ -1,0 +1,21 @@
+These are things to be implemented one by one:
+
+[DONE] add functions
+[DONE] code pretty indentation 
+- [ ] Smart calculations for the remaining spaces and gaps and give each element fair space. Messy Boxes
+- [ ] HTML interactivity 
+- [ ] LOOPS
+- [ ] Exact margins and paper sizes that override defaults
+- [ ] Negative Measurements and idea of layers
+- [ ] Templates presets for users to downloads and use
+- [ ] Badge/inline element colors should be working correctly
+- [ ] Stable, versioned releases
+- [ ] Custom fonts embedded in DOCX/HTML (Embedding fonts in the ZIP makes output portable).
+- [ ] Footnotes and page numbers in headers
+- [ ] Table column widths (override the defaults)
+- [ ] Combined alignment (center + top)
+- [ ] Mobile responsive by default (only for HTML Ofc)
+- [ ] VS Code extension
+- [ ] Conditional rendering and slots
+- [ ] loops AND variables
+- [ ] 
