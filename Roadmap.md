@@ -28,3 +28,4 @@ These are things to be implemented one by one (I will always reorder them):
 - [ ] typographically perfect, yet very fast
 - [ ] Grid System
 - [ ] Generalized enough to be expected for change, abstracted enough to change everything on the screen, convention enough to write fast without worrying about designs
+- [ ] current two cols/ cols system is buggy, in case the pre one is one and second is 2, then both are 2
