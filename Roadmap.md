@@ -2,7 +2,7 @@ These are things to be implemented one by one (I will always reorder them):
 
 [DONE] add functions
 [DONE] code pretty indentation 
-- [ ] Smart calculations for the remaining spaces and gaps and give each element fair space. Messy Boxes 
+- [ ] Smart calculations for the remaining spaces and gaps and give each element fair space. Messy Boxes (Complex text layout (CTL))
 - [ ] (Kerning, Hyphenation, Widow/orphan, Justification, Page balance) (smart way that not slow the render) (You cannot delegate layout to the reader's software)
 - [ ] HTML interactivity 
 - [ ] LOOPS
