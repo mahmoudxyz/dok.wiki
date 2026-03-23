@@ -27,3 +27,4 @@ These are things to be implemented one by one (I will always reorder them):
 - [ ] internal anchors, which could enable toc and ref manager 
 - [ ] typographically perfect, yet very fast
 - [ ] Grid System
+- [ ] Generalized enough to be expected for change, abstracted enough to change everything on the screen, convention enough to write fast without worrying about designs
