@@ -1,4 +1,4 @@
-These are things to be implemented one by one:
+These are things to be implemented one by one (I will always reorder them):
 
 [DONE] add functions
 [DONE] code pretty indentation 
