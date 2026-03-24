@@ -9,6 +9,7 @@ These are things to be implemented one by one (I will always reorder them):
 - [ ] HTML interactivity 
 - [ ] LOOPS
 - [ ] Exact margins and paper sizes that override defaults
+- [ ] Exact padding and paper sizes that override defaults
 - [ ] Negative Measurements and idea of layers
 - [ ] Templates presets for users to downloads and use
 - [ ] Badge/inline element colors should be working correctly
