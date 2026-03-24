@@ -31,3 +31,4 @@ These are things to be implemented one by one (I will always reorder them):
 - [ ] current two cols/ cols system is buggy, in case the pre one is one and second is 2, then both are 2
 - [ ] banner looks bad and AI overuse it, either remove it, or handle it better and more custom and pretty, more abstract, not banner
 - [ ] The RTL in table text cells is yes alignment, but not the order of columns themselves, also i can not add right or rtl to whole td/tr
+- [ ] bullet points are not rtl handled 
