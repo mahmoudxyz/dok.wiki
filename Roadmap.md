@@ -34,3 +34,4 @@ These are things to be implemented one by one (I will always reorder them):
 - [ ] The RTL in table text cells is yes alignment, but not the order of columns themselves, also i can not add right or rtl to whole td/tr
 - [ ] bullet points are not rtl handled 
 - [ ] support at least two measurement, one very arbitrary, and one is very minimal change and expressive and true, for example ht with 0 is two line one each other, and with 1, two line with space 1 (1 what? minimal space possible on html/docx)  
+- [ ] Frames and Boxes spaces and their Margins
